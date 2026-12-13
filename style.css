@@ -83,7 +83,8 @@ img{max-width:100%;display:block}
 .stats__num{font-family:var(--mincho);font-size:clamp(28px,6.4vw,42px);color:var(--sun);line-height:1.2;letter-spacing:.02em}
 .stats__num em{font-style:normal;font-size:.48em;margin-left:3px}
 .stats__label{font-size:12px;letter-spacing:.1em;color:rgba(255,255,255,.72);margin-top:8px}
-@media(min-width:760px){.stats{grid-template-columns:repeat(4,1fr)}}
+.stats__cell:nth-child(3):last-child{grid-column:1/-1}
+@media(min-width:760px){.stats{grid-template-columns:repeat(3,1fr)}.stats__cell:nth-child(3):last-child{grid-column:auto}}
 
 /* ---------- 事業 ---------- */
 .biz{border-top:1px solid var(--line);position:relative;z-index:2}
